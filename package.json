@@ -1,0 +1,11 @@
+{
+  "name": "json-pretty",
+  "version": "1.0.0",
+  "description": "Format JSON with configurable indentation and sorting",
+  "main": "main.js",
+  "bin": {
+    "json-pretty": "./main.js"
+  },
+  "keywords": ["json", "format", "pretty", "cli"],
+  "license": "MIT"
+}
